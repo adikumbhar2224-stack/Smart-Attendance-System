@@ -1,0 +1,16 @@
+# Python Virtual Environment
+venv/
+
+# Python Cache
+__pycache__/
+*.pyc
+
+# Personal and Biometric Data
+known_faces/
+attendance.csv
+
+# API Keys and Secrets
+.env
+
+# IDE Files
+.vscode/
