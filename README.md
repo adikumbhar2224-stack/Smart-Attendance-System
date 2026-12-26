@@ -67,6 +67,3 @@ Always run using the virtual environment's python:
 - **Slow Performance?** You can decrease the `FRAME_RESIZING` constant in `main.py`.
 - **Dlib installation fails?** Double-check that "Desktop development with C++" is fully installed in Visual Studio.
 
----
-
-_Created by Antigravity - AI Coding Assistant_
